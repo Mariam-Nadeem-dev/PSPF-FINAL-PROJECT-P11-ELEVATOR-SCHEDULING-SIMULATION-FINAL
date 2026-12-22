@@ -1,0 +1,9 @@
+# Compiled binaries and profiling output
+*.exe
+*.o
+gmon.out
+
+# Common editor / operating-system noise
+.DS_Store
+Thumbs.db
+.vscode/

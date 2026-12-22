@@ -1,0 +1,21 @@
+# Project: ElevatorScheduler
+# Simple Dev-C++ makefile for the procedural C++ simulation.
+
+CPP      = g++.exe
+OBJ      = main.o
+LINKOBJ  = main.o
+BIN      = ElevatorScheduler.exe
+CXXFLAGS = -std=c++11 -Wall -Wextra -pedantic
+
+.PHONY: all clean
+
+all: $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN)
+
+main.o: main.cpp
+	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
+
+clean:
+	del /Q $(OBJ) $(BIN) 2>NUL
